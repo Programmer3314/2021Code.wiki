@@ -1,4 +1,0 @@
-# Robot Functionality
-
-## Autonomous:
-## TeleOp:
