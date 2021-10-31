@@ -1,6 +1,6 @@
 Welcome to the 2021Code wiki!
 
-[Robot Functionality](wiki/Robot Functionality)
+[Robot Functionality](Robot_Functionality.md)
 
 Driver/Operator Controls
 
